@@ -1,16 +1,15 @@
-## Hi there 👋
+# Abool
 
-<!--
-**Shinobiscripter/Shinobiscripter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I optimize browser game ports for low-end Chromebooks and build VR games in Godot.
 
-Here are some ideas to get you started:
+![Tech I use](https://skillicons.dev/icons?i=js,html,css,git,github,godot)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [Bendy and the Ink Machine Web](https://github.com/Shinobiscripter/BATIMWeb) · Chromebook presets and faster startup
+- [GTA III Web](https://github.com/Shinobiscripter/GTA3Web-Chromebook-Optimized-) · Chromebook performance profiles
+- [Cuphead Web](https://github.com/Shinobiscripter/CupheadWebport-Chromebook-Optimization) · Performance presets and launcher improvements
+
+## Activity
+
+![GitHub contribution streak](https://github-readme-streak-stats-eight.vercel.app?user=Shinobiscripter&theme=dark&hide_border=true&background=0D1117)
