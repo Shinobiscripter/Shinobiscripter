@@ -1,6 +1,6 @@
 # Abool
 
-I optimize browser game ports for low-end Chromebooks and build VR games in Godot.
+I create and optimize browser game ports for low-end Chromebooks and I create normal games.
 
 ![Tech I use](https://skillicons.dev/icons?i=js,html,css,git,github,godot)
 
